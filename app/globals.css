@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --font-mono: 'DM Mono', monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: #0c0d0f;
+  color: #e8eaf0;
+}
+
+.font-mono { font-family: var(--font-mono) !important; }
